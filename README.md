@@ -1,12 +1,23 @@
+ ```
+    ________                _             __  __          __  
+   / ____/ /___ _____ ___  (_)___  ____ _/ / / /__  _____/ /_ 
+  / /_  / / __ `/ __ `__ \/ / __ \/ __ `/ /_/ / _ \/ ___/ __ \
+ / __/ / / /_/ / / / / / / / / / / /_/ / __  /  __/ /  / /_/ /
+/_/   /_/\__,_/_/ /_/ /_/_/_/ /_/\__, /_/ /_/\___/_/  /_.___/ 
+                                /____/                                                  
 > 
-> ### Make the game you want to see in this world.
+> Make the game you want to see in this world.
 > 
+```
+
 - Commonly referred to as Vaccaria. Or Vacc. Or Omi.
 - Recently graduated from the [University of the Philippines — Diliman](https://up.edu.ph/) with a Bachelor of Science in Computer Science.
 - ["Consultant for a Fan Project Discord Server"](https://github.com/Elysium-Delivery-Services/) - Mx. D********
 - Currently interested in UI/UX and backend systems, as well as computer security in general. Also a game developer if you haven't noticed.
 
 # Games
+- [Flowers of Manawari](https://vaccaria.itch.io/flowers-of-manawari)
+- [Far From Home](https://elysium-delivery-services.itch.io/far-from-home)
 - [Memento Solis](https://octavios-concert-hall.itch.io/memento-solis)
 - [Watermarked](https://aljowo.itch.io/watermarked)
 - [Peek-A-Boo (Red Velvet Fangame)](https://vaccaria.itch.io/peek-a-boo)
